@@ -8,7 +8,7 @@
 
 ![Odd Or Even](https://github.com/nagarajureddymyaka/Python-Applied-Programming-Learning/blob/master/Lab%201/Documentation/oddeven.PNG)
 
-##Rectangle Area and perimeter Calculations
+## Rectangle Area and perimeter Calculations
 
 
 ![Rectangle](https://github.com/nagarajureddymyaka/Python-Applied-Programming-Learning/blob/master/Lab%201/Documentation/rect.PNG)
