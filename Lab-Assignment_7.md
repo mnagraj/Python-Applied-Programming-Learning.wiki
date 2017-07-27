@@ -6,8 +6,12 @@
  Donald John Trump 45th current President United States. Trump Before entering politics, businessman television personality. Trump business career focused building renovating office towers, hotels, casinos, golf courses.
 
 
-## lemmatization
+# lemmatization
 
 ![](https://github.com/mnagraj/Python-Applied-Programming-Learning/blob/master/Lab%207/Documentation/Lem.PNG)
 
-## 
+# Removal of Verbs using pos
+![](https://github.com/mnagraj/Python-Applied-Programming-Learning/blob/master/Lab%207/Documentation/verb.PNG)
+# Word_FrequencyAndTop_fiveWords
+![](https://github.com/mnagraj/Python-Applied-Programming-Learning/blob/master/Lab%207/Documentation/top.PNG)
+ 
