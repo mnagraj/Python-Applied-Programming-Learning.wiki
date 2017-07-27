@@ -15,3 +15,5 @@
 # Word_FrequencyAndTop_fiveWords
 ![](https://github.com/mnagraj/Python-Applied-Programming-Learning/blob/master/Lab%207/Documentation/top.PNG)
  
+# Document
+[Lab 7 document](https://github.com/mnagraj/Python-Applied-Programming-Learning/blob/master/Lab%207/Documentation/lab7.docx)
